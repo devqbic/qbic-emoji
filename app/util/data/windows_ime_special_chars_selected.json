@@ -1,0 +1,2412 @@
+[
+  {
+    "character": "0",
+    "code_point": 48,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "DIGIT ZERO",
+    "short_name": "DIGIT ZERO",
+    "short_names": "DIGIT ZERO",
+    "block": "DIGIT"
+  },
+  {
+    "character": "1",
+    "code_point": 49,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "DIGIT ONE",
+    "short_name": "DIGIT ONE",
+    "short_names": "DIGIT ONE",
+    "block": "DIGIT"
+  },
+  {
+    "character": "2",
+    "code_point": 50,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "DIGIT TWO",
+    "short_name": "DIGIT TWO",
+    "short_names": "DIGIT TWO",
+    "block": "DIGIT"
+  },
+  {
+    "character": "3",
+    "code_point": 51,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "DIGIT THREE",
+    "short_name": "DIGIT THREE",
+    "short_names": "DIGIT THREE",
+    "block": "DIGIT"
+  },
+  {
+    "character": "4",
+    "code_point": 52,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "DIGIT FOUR",
+    "short_name": "DIGIT FOUR",
+    "short_names": "DIGIT FOUR",
+    "block": "DIGIT"
+  },
+  {
+    "character": "5",
+    "code_point": 53,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "DIGIT FIVE",
+    "short_name": "DIGIT FIVE",
+    "short_names": "DIGIT FIVE",
+    "block": "DIGIT"
+  },
+  {
+    "character": "6",
+    "code_point": 54,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "DIGIT SIX",
+    "short_name": "DIGIT SIX",
+    "short_names": "DIGIT SIX",
+    "block": "DIGIT"
+  },
+  {
+    "character": "7",
+    "code_point": 55,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "DIGIT SEVEN",
+    "short_name": "DIGIT SEVEN",
+    "short_names": "DIGIT SEVEN",
+    "block": "DIGIT"
+  },
+  {
+    "character": "8",
+    "code_point": 56,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "DIGIT EIGHT",
+    "short_name": "DIGIT EIGHT",
+    "short_names": "DIGIT EIGHT",
+    "block": "DIGIT"
+  },
+  {
+    "character": "9",
+    "code_point": 57,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "DIGIT NINE",
+    "short_name": "DIGIT NINE",
+    "short_names": "DIGIT NINE",
+    "block": "DIGIT"
+  },
+  {
+    "character": "ⅰ",
+    "code_point": 8560,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "SMALL ROMAN NUMERAL ONE",
+    "short_name": "SMALL ROMAN NUMERAL ONE",
+    "short_names": "SMALL ROMAN NUMERAL ONE",
+    "block": "SMALL"
+  },
+  {
+    "character": "ⅱ",
+    "code_point": 8561,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "SMALL ROMAN NUMERAL TWO",
+    "short_name": "SMALL ROMAN NUMERAL TWO",
+    "short_names": "SMALL ROMAN NUMERAL TWO",
+    "block": "SMALL"
+  },
+  {
+    "character": "ⅲ",
+    "code_point": 8562,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "SMALL ROMAN NUMERAL THREE",
+    "short_name": "SMALL ROMAN NUMERAL THREE",
+    "short_names": "SMALL ROMAN NUMERAL THREE",
+    "block": "SMALL"
+  },
+  {
+    "character": "ⅳ",
+    "code_point": 8563,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "SMALL ROMAN NUMERAL FOUR",
+    "short_name": "SMALL ROMAN NUMERAL FOUR",
+    "short_names": "SMALL ROMAN NUMERAL FOUR",
+    "block": "SMALL"
+  },
+  {
+    "character": "ⅴ",
+    "code_point": 8564,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "SMALL ROMAN NUMERAL FIVE",
+    "short_name": "SMALL ROMAN NUMERAL FIVE",
+    "short_names": "SMALL ROMAN NUMERAL FIVE",
+    "block": "SMALL"
+  },
+  {
+    "character": "ⅵ",
+    "code_point": 8565,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "SMALL ROMAN NUMERAL SIX",
+    "short_name": "SMALL ROMAN NUMERAL SIX",
+    "short_names": "SMALL ROMAN NUMERAL SIX",
+    "block": "SMALL"
+  },
+  {
+    "character": "ⅶ",
+    "code_point": 8566,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "SMALL ROMAN NUMERAL SEVEN",
+    "short_name": "SMALL ROMAN NUMERAL SEVEN",
+    "short_names": "SMALL ROMAN NUMERAL SEVEN",
+    "block": "SMALL"
+  },
+  {
+    "character": "ⅷ",
+    "code_point": 8567,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "SMALL ROMAN NUMERAL EIGHT",
+    "short_name": "SMALL ROMAN NUMERAL EIGHT",
+    "short_names": "SMALL ROMAN NUMERAL EIGHT",
+    "block": "SMALL"
+  },
+  {
+    "character": "ⅸ",
+    "code_point": 8568,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "SMALL ROMAN NUMERAL NINE",
+    "short_name": "SMALL ROMAN NUMERAL NINE",
+    "short_names": "SMALL ROMAN NUMERAL NINE",
+    "block": "SMALL"
+  },
+  {
+    "character": "ⅹ",
+    "code_point": 8569,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "SMALL ROMAN NUMERAL TEN",
+    "short_name": "SMALL ROMAN NUMERAL TEN",
+    "short_names": "SMALL ROMAN NUMERAL TEN",
+    "block": "SMALL"
+  },
+  {
+    "character": "Ⅰ",
+    "code_point": 8544,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "ROMAN NUMERAL ONE",
+    "short_name": "ROMAN NUMERAL ONE",
+    "short_names": "ROMAN NUMERAL ONE",
+    "block": "ROMAN"
+  },
+  {
+    "character": "Ⅱ",
+    "code_point": 8545,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "ROMAN NUMERAL TWO",
+    "short_name": "ROMAN NUMERAL TWO",
+    "short_names": "ROMAN NUMERAL TWO",
+    "block": "ROMAN"
+  },
+  {
+    "character": "Ⅲ",
+    "code_point": 8546,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "ROMAN NUMERAL THREE",
+    "short_name": "ROMAN NUMERAL THREE",
+    "short_names": "ROMAN NUMERAL THREE",
+    "block": "ROMAN"
+  },
+  {
+    "character": "Ⅳ",
+    "code_point": 8547,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "ROMAN NUMERAL FOUR",
+    "short_name": "ROMAN NUMERAL FOUR",
+    "short_names": "ROMAN NUMERAL FOUR",
+    "block": "ROMAN"
+  },
+  {
+    "character": "Ⅴ",
+    "code_point": 8548,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "ROMAN NUMERAL FIVE",
+    "short_name": "ROMAN NUMERAL FIVE",
+    "short_names": "ROMAN NUMERAL FIVE",
+    "block": "ROMAN"
+  },
+  {
+    "character": "Ⅵ",
+    "code_point": 8549,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "ROMAN NUMERAL SIX",
+    "short_name": "ROMAN NUMERAL SIX",
+    "short_names": "ROMAN NUMERAL SIX",
+    "block": "ROMAN"
+  },
+  {
+    "character": "Ⅶ",
+    "code_point": 8550,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "ROMAN NUMERAL SEVEN",
+    "short_name": "ROMAN NUMERAL SEVEN",
+    "short_names": "ROMAN NUMERAL SEVEN",
+    "block": "ROMAN"
+  },
+  {
+    "character": "Ⅷ",
+    "code_point": 8551,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "ROMAN NUMERAL EIGHT",
+    "short_name": "ROMAN NUMERAL EIGHT",
+    "short_names": "ROMAN NUMERAL EIGHT",
+    "block": "ROMAN"
+  },
+  {
+    "character": "Ⅸ",
+    "code_point": 8552,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "ROMAN NUMERAL NINE",
+    "short_name": "ROMAN NUMERAL NINE",
+    "short_names": "ROMAN NUMERAL NINE",
+    "block": "ROMAN"
+  },
+  {
+    "character": "Ⅹ",
+    "code_point": 8553,
+    "category": "유니코드",
+    "subcategory": "ㅈ",
+    "name": "ROMAN NUMERAL TEN",
+    "short_name": "ROMAN NUMERAL TEN",
+    "short_names": "ROMAN NUMERAL TEN",
+    "block": "ROMAN"
+  },
+  {
+    "character": "½",
+    "code_point": 189,
+    "category": "유니코드",
+    "subcategory": "ㅊ",
+    "name": "VULGAR FRACTION ONE HALF",
+    "short_name": "VULGAR FRACTION ONE HALF",
+    "short_names": "VULGAR FRACTION ONE HALF",
+    "block": "VULGAR"
+  },
+  {
+    "character": "⅔",
+    "code_point": 8532,
+    "category": "유니코드",
+    "subcategory": "ㅊ",
+    "name": "VULGAR FRACTION TWO THIRDS",
+    "short_name": "VULGAR FRACTION TWO THIRDS",
+    "short_names": "VULGAR FRACTION TWO THIRDS",
+    "block": "VULGAR"
+  },
+  {
+    "character": "⅔",
+    "code_point": 8532,
+    "category": "유니코드",
+    "subcategory": "ㅊ",
+    "name": "VULGAR FRACTION TWO THIRDS",
+    "short_name": "VULGAR FRACTION TWO THIRDS",
+    "short_names": "VULGAR FRACTION TWO THIRDS",
+    "block": "VULGAR"
+  },
+  {
+    "character": "¼",
+    "code_point": 188,
+    "category": "유니코드",
+    "subcategory": "ㅊ",
+    "name": "VULGAR FRACTION ONE QUARTER",
+    "short_name": "VULGAR FRACTION ONE QUARTER",
+    "short_names": "VULGAR FRACTION ONE QUARTER",
+    "block": "VULGAR"
+  },
+  {
+    "character": "¾",
+    "code_point": 190,
+    "category": "유니코드",
+    "subcategory": "ㅊ",
+    "name": "VULGAR FRACTION THREE QUARTERS",
+    "short_name": "VULGAR FRACTION THREE QUARTERS",
+    "short_names": "VULGAR FRACTION THREE QUARTERS",
+    "block": "VULGAR"
+  },
+  {
+    "character": "⅛",
+    "code_point": 8539,
+    "category": "유니코드",
+    "subcategory": "ㅊ",
+    "name": "VULGAR FRACTION ONE EIGHTH",
+    "short_name": "VULGAR FRACTION ONE EIGHTH",
+    "short_names": "VULGAR FRACTION ONE EIGHTH",
+    "block": "VULGAR"
+  },
+  {
+    "character": "⅜",
+    "code_point": 8540,
+    "category": "유니코드",
+    "subcategory": "ㅊ",
+    "name": "VULGAR FRACTION THREE EIGHTHS",
+    "short_name": "VULGAR FRACTION THREE EIGHTHS",
+    "short_names": "VULGAR FRACTION THREE EIGHTHS",
+    "block": "VULGAR"
+  },
+  {
+    "character": "⅝",
+    "code_point": 8541,
+    "category": "유니코드",
+    "subcategory": "ㅊ",
+    "name": "VULGAR FRACTION FIVE EIGHTHS",
+    "short_name": "VULGAR FRACTION FIVE EIGHTHS",
+    "short_names": "VULGAR FRACTION FIVE EIGHTHS",
+    "block": "VULGAR"
+  },
+  {
+    "character": "⅞",
+    "code_point": 8542,
+    "category": "유니코드",
+    "subcategory": "ㅊ",
+    "name": "VULGAR FRACTION SEVEN EIGHTHS",
+    "short_name": "VULGAR FRACTION SEVEN EIGHTHS",
+    "short_names": "VULGAR FRACTION SEVEN EIGHTHS",
+    "block": "VULGAR"
+  },
+  {
+    "character": "¹",
+    "code_point": 185,
+    "category": "유니코드",
+    "subcategory": "ㅊ",
+    "name": "SUPERSCRIPT ONE",
+    "short_name": "SUPERSCRIPT ONE",
+    "short_names": "SUPERSCRIPT ONE",
+    "block": "SUPERSCRIPT"
+  },
+  {
+    "character": "²",
+    "code_point": 178,
+    "category": "유니코드",
+    "subcategory": "ㅊ",
+    "name": "SUPERSCRIPT TWO",
+    "short_name": "SUPERSCRIPT TWO",
+    "short_names": "SUPERSCRIPT TWO",
+    "block": "SUPERSCRIPT"
+  },
+  {
+    "character": "³",
+    "code_point": 179,
+    "category": "유니코드",
+    "subcategory": "ㅊ",
+    "name": "SUPERSCRIPT THREE",
+    "short_name": "SUPERSCRIPT THREE",
+    "short_names": "SUPERSCRIPT THREE",
+    "block": "SUPERSCRIPT"
+  },
+  {
+    "character": "⁴",
+    "code_point": 8308,
+    "category": "유니코드",
+    "subcategory": "ㅊ",
+    "name": "SUPERSCRIPT FOUR",
+    "short_name": "SUPERSCRIPT FOUR",
+    "short_names": "SUPERSCRIPT FOUR",
+    "block": "SUPERSCRIPT"
+  },
+  {
+    "character": "ⁿ",
+    "code_point": 8319,
+    "category": "유니코드",
+    "subcategory": "ㅊ",
+    "name": "SUPERSCRIPT LATIN SMALL LETTER N",
+    "short_name": "SUPERSCRIPT LATIN SMALL LETTER N",
+    "short_names": "SUPERSCRIPT LATIN SMALL LETTER N",
+    "block": "SUPERSCRIPT"
+  },
+  {
+    "character": "₁",
+    "code_point": 8321,
+    "category": "유니코드",
+    "subcategory": "ㅊ",
+    "name": "SUBSCRIPT ONE",
+    "short_name": "SUBSCRIPT ONE",
+    "short_names": "SUBSCRIPT ONE",
+    "block": "SUBSCRIPT"
+  },
+  {
+    "character": "₂",
+    "code_point": 8322,
+    "category": "유니코드",
+    "subcategory": "ㅊ",
+    "name": "SUBSCRIPT TWO",
+    "short_name": "SUBSCRIPT TWO",
+    "short_names": "SUBSCRIPT TWO",
+    "block": "SUBSCRIPT"
+  },
+  {
+    "character": "₃",
+    "code_point": 8323,
+    "category": "유니코드",
+    "subcategory": "ㅊ",
+    "name": "SUBSCRIPT THREE",
+    "short_name": "SUBSCRIPT THREE",
+    "short_names": "SUBSCRIPT THREE",
+    "block": "SUBSCRIPT"
+  },
+  {
+    "character": "₄",
+    "code_point": 8324,
+    "category": "유니코드",
+    "subcategory": "ㅊ",
+    "name": "SUBSCRIPT FOUR",
+    "short_name": "SUBSCRIPT FOUR",
+    "short_names": "SUBSCRIPT FOUR",
+    "block": "SUBSCRIPT"
+  },
+  {
+    "character": "ㄱ",
+    "code_point": 12593,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER KIYEOK",
+    "short_name": "HANGUL LETTER KIYEOK",
+    "short_names": "HANGUL LETTER KIYEOK",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㄲ",
+    "code_point": 12594,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER SSANGKIYEOK",
+    "short_name": "HANGUL LETTER SSANGKIYEOK",
+    "short_names": "HANGUL LETTER SSANGKIYEOK",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㄳ",
+    "code_point": 12595,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER KIYEOK-SIOS",
+    "short_name": "HANGUL LETTER KIYEOK-SIOS",
+    "short_names": "HANGUL LETTER KIYEOK-SIOS",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㄴ",
+    "code_point": 12596,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER NIEUN",
+    "short_name": "HANGUL LETTER NIEUN",
+    "short_names": "HANGUL LETTER NIEUN",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㄵ",
+    "code_point": 12597,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER NIEUN-CIEUC",
+    "short_name": "HANGUL LETTER NIEUN-CIEUC",
+    "short_names": "HANGUL LETTER NIEUN-CIEUC",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㄶ",
+    "code_point": 12598,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER NIEUN-HIEUH",
+    "short_name": "HANGUL LETTER NIEUN-HIEUH",
+    "short_names": "HANGUL LETTER NIEUN-HIEUH",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㄷ",
+    "code_point": 12599,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER TIKEUT",
+    "short_name": "HANGUL LETTER TIKEUT",
+    "short_names": "HANGUL LETTER TIKEUT",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㄸ",
+    "code_point": 12600,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER SSANGTIKEUT",
+    "short_name": "HANGUL LETTER SSANGTIKEUT",
+    "short_names": "HANGUL LETTER SSANGTIKEUT",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㄹ",
+    "code_point": 12601,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER RIEUL",
+    "short_name": "HANGUL LETTER RIEUL",
+    "short_names": "HANGUL LETTER RIEUL",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㄺ",
+    "code_point": 12602,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER RIEUL-KIYEOK",
+    "short_name": "HANGUL LETTER RIEUL-KIYEOK",
+    "short_names": "HANGUL LETTER RIEUL-KIYEOK",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㄻ",
+    "code_point": 12603,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER RIEUL-MIEUM",
+    "short_name": "HANGUL LETTER RIEUL-MIEUM",
+    "short_names": "HANGUL LETTER RIEUL-MIEUM",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㄼ",
+    "code_point": 12604,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER RIEUL-PIEUP",
+    "short_name": "HANGUL LETTER RIEUL-PIEUP",
+    "short_names": "HANGUL LETTER RIEUL-PIEUP",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㄽ",
+    "code_point": 12605,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER RIEUL-SIOS",
+    "short_name": "HANGUL LETTER RIEUL-SIOS",
+    "short_names": "HANGUL LETTER RIEUL-SIOS",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㄾ",
+    "code_point": 12606,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER RIEUL-THIEUTH",
+    "short_name": "HANGUL LETTER RIEUL-THIEUTH",
+    "short_names": "HANGUL LETTER RIEUL-THIEUTH",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㄿ",
+    "code_point": 12607,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER RIEUL-PHIEUPH",
+    "short_name": "HANGUL LETTER RIEUL-PHIEUPH",
+    "short_names": "HANGUL LETTER RIEUL-PHIEUPH",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅀ",
+    "code_point": 12608,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER RIEUL-HIEUH",
+    "short_name": "HANGUL LETTER RIEUL-HIEUH",
+    "short_names": "HANGUL LETTER RIEUL-HIEUH",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅁ",
+    "code_point": 12609,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER MIEUM",
+    "short_name": "HANGUL LETTER MIEUM",
+    "short_names": "HANGUL LETTER MIEUM",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅂ",
+    "code_point": 12610,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER PIEUP",
+    "short_name": "HANGUL LETTER PIEUP",
+    "short_names": "HANGUL LETTER PIEUP",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅃ",
+    "code_point": 12611,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER SSANGPIEUP",
+    "short_name": "HANGUL LETTER SSANGPIEUP",
+    "short_names": "HANGUL LETTER SSANGPIEUP",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅄ",
+    "code_point": 12612,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER PIEUP-SIOS",
+    "short_name": "HANGUL LETTER PIEUP-SIOS",
+    "short_names": "HANGUL LETTER PIEUP-SIOS",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅅ",
+    "code_point": 12613,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER SIOS",
+    "short_name": "HANGUL LETTER SIOS",
+    "short_names": "HANGUL LETTER SIOS",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅆ",
+    "code_point": 12614,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER SSANGSIOS",
+    "short_name": "HANGUL LETTER SSANGSIOS",
+    "short_names": "HANGUL LETTER SSANGSIOS",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅇ",
+    "code_point": 12615,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER IEUNG",
+    "short_name": "HANGUL LETTER IEUNG",
+    "short_names": "HANGUL LETTER IEUNG",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅈ",
+    "code_point": 12616,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER CIEUC",
+    "short_name": "HANGUL LETTER CIEUC",
+    "short_names": "HANGUL LETTER CIEUC",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅉ",
+    "code_point": 12617,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER SSANGCIEUC",
+    "short_name": "HANGUL LETTER SSANGCIEUC",
+    "short_names": "HANGUL LETTER SSANGCIEUC",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅊ",
+    "code_point": 12618,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER CHIEUCH",
+    "short_name": "HANGUL LETTER CHIEUCH",
+    "short_names": "HANGUL LETTER CHIEUCH",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅋ",
+    "code_point": 12619,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER KHIEUKH",
+    "short_name": "HANGUL LETTER KHIEUKH",
+    "short_names": "HANGUL LETTER KHIEUKH",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅌ",
+    "code_point": 12620,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER THIEUTH",
+    "short_name": "HANGUL LETTER THIEUTH",
+    "short_names": "HANGUL LETTER THIEUTH",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅍ",
+    "code_point": 12621,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER PHIEUPH",
+    "short_name": "HANGUL LETTER PHIEUPH",
+    "short_names": "HANGUL LETTER PHIEUPH",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅎ",
+    "code_point": 12622,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER HIEUH",
+    "short_name": "HANGUL LETTER HIEUH",
+    "short_names": "HANGUL LETTER HIEUH",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅏ",
+    "code_point": 12623,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER A",
+    "short_name": "HANGUL LETTER A",
+    "short_names": "HANGUL LETTER A",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅐ",
+    "code_point": 12624,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER AE",
+    "short_name": "HANGUL LETTER AE",
+    "short_names": "HANGUL LETTER AE",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅑ",
+    "code_point": 12625,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER YA",
+    "short_name": "HANGUL LETTER YA",
+    "short_names": "HANGUL LETTER YA",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅒ",
+    "code_point": 12626,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER YAE",
+    "short_name": "HANGUL LETTER YAE",
+    "short_names": "HANGUL LETTER YAE",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅓ",
+    "code_point": 12627,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER EO",
+    "short_name": "HANGUL LETTER EO",
+    "short_names": "HANGUL LETTER EO",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅔ",
+    "code_point": 12628,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER E",
+    "short_name": "HANGUL LETTER E",
+    "short_names": "HANGUL LETTER E",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅕ",
+    "code_point": 12629,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER YEO",
+    "short_name": "HANGUL LETTER YEO",
+    "short_names": "HANGUL LETTER YEO",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅖ",
+    "code_point": 12630,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER YE",
+    "short_name": "HANGUL LETTER YE",
+    "short_names": "HANGUL LETTER YE",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅗ",
+    "code_point": 12631,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER O",
+    "short_name": "HANGUL LETTER O",
+    "short_names": "HANGUL LETTER O",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅘ",
+    "code_point": 12632,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER WA",
+    "short_name": "HANGUL LETTER WA",
+    "short_names": "HANGUL LETTER WA",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅙ",
+    "code_point": 12633,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER WAE",
+    "short_name": "HANGUL LETTER WAE",
+    "short_names": "HANGUL LETTER WAE",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅚ",
+    "code_point": 12634,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER OE",
+    "short_name": "HANGUL LETTER OE",
+    "short_names": "HANGUL LETTER OE",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅛ",
+    "code_point": 12635,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER YO",
+    "short_name": "HANGUL LETTER YO",
+    "short_names": "HANGUL LETTER YO",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅜ",
+    "code_point": 12636,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER U",
+    "short_name": "HANGUL LETTER U",
+    "short_names": "HANGUL LETTER U",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅝ",
+    "code_point": 12637,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER WEO",
+    "short_name": "HANGUL LETTER WEO",
+    "short_names": "HANGUL LETTER WEO",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅞ",
+    "code_point": 12638,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER WE",
+    "short_name": "HANGUL LETTER WE",
+    "short_names": "HANGUL LETTER WE",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅟ",
+    "code_point": 12639,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER WI",
+    "short_name": "HANGUL LETTER WI",
+    "short_names": "HANGUL LETTER WI",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅠ",
+    "code_point": 12640,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER YU",
+    "short_name": "HANGUL LETTER YU",
+    "short_names": "HANGUL LETTER YU",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅡ",
+    "code_point": 12641,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER EU",
+    "short_name": "HANGUL LETTER EU",
+    "short_names": "HANGUL LETTER EU",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅢ",
+    "code_point": 12642,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER YI",
+    "short_name": "HANGUL LETTER YI",
+    "short_names": "HANGUL LETTER YI",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅣ",
+    "code_point": 12643,
+    "category": "유니코드",
+    "subcategory": "ㅋ",
+    "name": "HANGUL LETTER I",
+    "short_name": "HANGUL LETTER I",
+    "short_names": "HANGUL LETTER I",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅥ",
+    "code_point": 12645,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER SSANGNIEUN",
+    "short_name": "HANGUL LETTER SSANGNIEUN",
+    "short_names": "HANGUL LETTER SSANGNIEUN",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅦ",
+    "code_point": 12646,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER NIEUN-TIKEUT",
+    "short_name": "HANGUL LETTER NIEUN-TIKEUT",
+    "short_names": "HANGUL LETTER NIEUN-TIKEUT",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅧ",
+    "code_point": 12647,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER NIEUN-SIOS",
+    "short_name": "HANGUL LETTER NIEUN-SIOS",
+    "short_names": "HANGUL LETTER NIEUN-SIOS",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅨ",
+    "code_point": 12648,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER NIEUN-PANSIOS",
+    "short_name": "HANGUL LETTER NIEUN-PANSIOS",
+    "short_names": "HANGUL LETTER NIEUN-PANSIOS",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅩ",
+    "code_point": 12649,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER RIEUL-KIYEOK-SIOS",
+    "short_name": "HANGUL LETTER RIEUL-KIYEOK-SIOS",
+    "short_names": "HANGUL LETTER RIEUL-KIYEOK-SIOS",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅪ",
+    "code_point": 12650,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER RIEUL-TIKEUT",
+    "short_name": "HANGUL LETTER RIEUL-TIKEUT",
+    "short_names": "HANGUL LETTER RIEUL-TIKEUT",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅫ",
+    "code_point": 12651,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER RIEUL-PIEUP-SIOS",
+    "short_name": "HANGUL LETTER RIEUL-PIEUP-SIOS",
+    "short_names": "HANGUL LETTER RIEUL-PIEUP-SIOS",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅬ",
+    "code_point": 12652,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER RIEUL-PANSIOS",
+    "short_name": "HANGUL LETTER RIEUL-PANSIOS",
+    "short_names": "HANGUL LETTER RIEUL-PANSIOS",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅭ",
+    "code_point": 12653,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER RIEUL-YEORINHIEUH",
+    "short_name": "HANGUL LETTER RIEUL-YEORINHIEUH",
+    "short_names": "HANGUL LETTER RIEUL-YEORINHIEUH",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅮ",
+    "code_point": 12654,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER MIEUM-PIEUP",
+    "short_name": "HANGUL LETTER MIEUM-PIEUP",
+    "short_names": "HANGUL LETTER MIEUM-PIEUP",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅯ",
+    "code_point": 12655,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER MIEUM-SIOS",
+    "short_name": "HANGUL LETTER MIEUM-SIOS",
+    "short_names": "HANGUL LETTER MIEUM-SIOS",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅰ",
+    "code_point": 12656,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER MIEUM-PANSIOS",
+    "short_name": "HANGUL LETTER MIEUM-PANSIOS",
+    "short_names": "HANGUL LETTER MIEUM-PANSIOS",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅱ",
+    "code_point": 12657,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER KAPYEOUNMIEUM",
+    "short_name": "HANGUL LETTER KAPYEOUNMIEUM",
+    "short_names": "HANGUL LETTER KAPYEOUNMIEUM",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅲ",
+    "code_point": 12658,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER PIEUP-KIYEOK",
+    "short_name": "HANGUL LETTER PIEUP-KIYEOK",
+    "short_names": "HANGUL LETTER PIEUP-KIYEOK",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅳ",
+    "code_point": 12659,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER PIEUP-TIKEUT",
+    "short_name": "HANGUL LETTER PIEUP-TIKEUT",
+    "short_names": "HANGUL LETTER PIEUP-TIKEUT",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅴ",
+    "code_point": 12660,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER PIEUP-SIOS-KIYEOK",
+    "short_name": "HANGUL LETTER PIEUP-SIOS-KIYEOK",
+    "short_names": "HANGUL LETTER PIEUP-SIOS-KIYEOK",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅵ",
+    "code_point": 12661,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER PIEUP-SIOS-TIKEUT",
+    "short_name": "HANGUL LETTER PIEUP-SIOS-TIKEUT",
+    "short_names": "HANGUL LETTER PIEUP-SIOS-TIKEUT",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅶ",
+    "code_point": 12662,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER PIEUP-CIEUC",
+    "short_name": "HANGUL LETTER PIEUP-CIEUC",
+    "short_names": "HANGUL LETTER PIEUP-CIEUC",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅷ",
+    "code_point": 12663,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER PIEUP-THIEUTH",
+    "short_name": "HANGUL LETTER PIEUP-THIEUTH",
+    "short_names": "HANGUL LETTER PIEUP-THIEUTH",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅸ",
+    "code_point": 12664,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER KAPYEOUNPIEUP",
+    "short_name": "HANGUL LETTER KAPYEOUNPIEUP",
+    "short_names": "HANGUL LETTER KAPYEOUNPIEUP",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅹ",
+    "code_point": 12665,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER KAPYEOUNSSANGPIEUP",
+    "short_name": "HANGUL LETTER KAPYEOUNSSANGPIEUP",
+    "short_names": "HANGUL LETTER KAPYEOUNSSANGPIEUP",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅺ",
+    "code_point": 12666,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER SIOS-KIYEOK",
+    "short_name": "HANGUL LETTER SIOS-KIYEOK",
+    "short_names": "HANGUL LETTER SIOS-KIYEOK",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅻ",
+    "code_point": 12667,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER SIOS-NIEUN",
+    "short_name": "HANGUL LETTER SIOS-NIEUN",
+    "short_names": "HANGUL LETTER SIOS-NIEUN",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅼ",
+    "code_point": 12668,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER SIOS-TIKEUT",
+    "short_name": "HANGUL LETTER SIOS-TIKEUT",
+    "short_names": "HANGUL LETTER SIOS-TIKEUT",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅽ",
+    "code_point": 12669,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER SIOS-PIEUP",
+    "short_name": "HANGUL LETTER SIOS-PIEUP",
+    "short_names": "HANGUL LETTER SIOS-PIEUP",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅾ",
+    "code_point": 12670,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER SIOS-CIEUC",
+    "short_name": "HANGUL LETTER SIOS-CIEUC",
+    "short_names": "HANGUL LETTER SIOS-CIEUC",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㅿ",
+    "code_point": 12671,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER PANSIOS",
+    "short_name": "HANGUL LETTER PANSIOS",
+    "short_names": "HANGUL LETTER PANSIOS",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㆀ",
+    "code_point": 12672,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER SSANGIEUNG",
+    "short_name": "HANGUL LETTER SSANGIEUNG",
+    "short_names": "HANGUL LETTER SSANGIEUNG",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㆁ",
+    "code_point": 12673,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER YESIEUNG",
+    "short_name": "HANGUL LETTER YESIEUNG",
+    "short_names": "HANGUL LETTER YESIEUNG",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㆂ",
+    "code_point": 12674,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER YESIEUNG-SIOS",
+    "short_name": "HANGUL LETTER YESIEUNG-SIOS",
+    "short_names": "HANGUL LETTER YESIEUNG-SIOS",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㆃ",
+    "code_point": 12675,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER YESIEUNG-PANSIOS",
+    "short_name": "HANGUL LETTER YESIEUNG-PANSIOS",
+    "short_names": "HANGUL LETTER YESIEUNG-PANSIOS",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㆄ",
+    "code_point": 12676,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER KAPYEOUNPHIEUPH",
+    "short_name": "HANGUL LETTER KAPYEOUNPHIEUPH",
+    "short_names": "HANGUL LETTER KAPYEOUNPHIEUPH",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㆅ",
+    "code_point": 12677,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER SSANGHIEUH",
+    "short_name": "HANGUL LETTER SSANGHIEUH",
+    "short_names": "HANGUL LETTER SSANGHIEUH",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㆆ",
+    "code_point": 12678,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER YEORINHIEUH",
+    "short_name": "HANGUL LETTER YEORINHIEUH",
+    "short_names": "HANGUL LETTER YEORINHIEUH",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㆇ",
+    "code_point": 12679,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER YO-YA",
+    "short_name": "HANGUL LETTER YO-YA",
+    "short_names": "HANGUL LETTER YO-YA",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㆈ",
+    "code_point": 12680,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER YO-YAE",
+    "short_name": "HANGUL LETTER YO-YAE",
+    "short_names": "HANGUL LETTER YO-YAE",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㆉ",
+    "code_point": 12681,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER YO-I",
+    "short_name": "HANGUL LETTER YO-I",
+    "short_names": "HANGUL LETTER YO-I",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㆊ",
+    "code_point": 12682,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER YU-YEO",
+    "short_name": "HANGUL LETTER YU-YEO",
+    "short_names": "HANGUL LETTER YU-YEO",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㆋ",
+    "code_point": 12683,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER YU-YE",
+    "short_name": "HANGUL LETTER YU-YE",
+    "short_names": "HANGUL LETTER YU-YE",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㆌ",
+    "code_point": 12684,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER YU-I",
+    "short_name": "HANGUL LETTER YU-I",
+    "short_names": "HANGUL LETTER YU-I",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㆍ",
+    "code_point": 12685,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER ARAEA",
+    "short_name": "HANGUL LETTER ARAEA",
+    "short_names": "HANGUL LETTER ARAEA",
+    "block": "HANGUL"
+  },
+  {
+    "character": "ㆎ",
+    "code_point": 12686,
+    "category": "유니코드",
+    "subcategory": "ㅌ",
+    "name": "HANGUL LETTER ARAEAE",
+    "short_name": "HANGUL LETTER ARAEAE",
+    "short_names": "HANGUL LETTER ARAEAE",
+    "block": "HANGUL"
+  },
+  {
+    "character": "Ａ",
+    "code_point": 65313,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER A",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER A",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER A",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｂ",
+    "code_point": 65314,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER B",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER B",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER B",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｃ",
+    "code_point": 65315,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER C",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER C",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER C",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｄ",
+    "code_point": 65316,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER D",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER D",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER D",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｅ",
+    "code_point": 65317,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER E",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER E",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER E",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｆ",
+    "code_point": 65318,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER F",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER F",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER F",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｇ",
+    "code_point": 65319,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER G",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER G",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER G",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｈ",
+    "code_point": 65320,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER H",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER H",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER H",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｉ",
+    "code_point": 65321,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER I",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER I",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER I",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｊ",
+    "code_point": 65322,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER J",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER J",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER J",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｋ",
+    "code_point": 65323,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER K",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER K",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER K",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｌ",
+    "code_point": 65324,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER L",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER L",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER L",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｍ",
+    "code_point": 65325,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER M",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER M",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER M",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｎ",
+    "code_point": 65326,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER N",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER N",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER N",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｏ",
+    "code_point": 65327,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER O",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER O",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER O",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｐ",
+    "code_point": 65328,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER P",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER P",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER P",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｑ",
+    "code_point": 65329,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER Q",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER Q",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER Q",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｒ",
+    "code_point": 65330,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER R",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER R",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER R",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｓ",
+    "code_point": 65331,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER S",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER S",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER S",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｔ",
+    "code_point": 65332,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER T",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER T",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER T",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｕ",
+    "code_point": 65333,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER U",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER U",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER U",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｖ",
+    "code_point": 65334,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER V",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER V",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER V",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｗ",
+    "code_point": 65335,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER W",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER W",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER W",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｘ",
+    "code_point": 65336,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER X",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER X",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER X",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｙ",
+    "code_point": 65337,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER Y",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER Y",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER Y",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Ｚ",
+    "code_point": 65338,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN CAPITAL LETTER Z",
+    "short_name": "FULLWIDTH LATIN CAPITAL LETTER Z",
+    "short_names": "FULLWIDTH LATIN CAPITAL LETTER Z",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ａ",
+    "code_point": 65345,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER A",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER A",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER A",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｂ",
+    "code_point": 65346,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER B",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER B",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER B",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｃ",
+    "code_point": 65347,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER C",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER C",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER C",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｄ",
+    "code_point": 65348,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER D",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER D",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER D",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｅ",
+    "code_point": 65349,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER E",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER E",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER E",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｆ",
+    "code_point": 65350,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER F",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER F",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER F",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｇ",
+    "code_point": 65351,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER G",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER G",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER G",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｈ",
+    "code_point": 65352,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER H",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER H",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER H",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｉ",
+    "code_point": 65353,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER I",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER I",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER I",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｊ",
+    "code_point": 65354,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER J",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER J",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER J",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｋ",
+    "code_point": 65355,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER K",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER K",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER K",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｌ",
+    "code_point": 65356,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER L",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER L",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER L",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｍ",
+    "code_point": 65357,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER M",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER M",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER M",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｎ",
+    "code_point": 65358,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER N",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER N",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER N",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｏ",
+    "code_point": 65359,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER O",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER O",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER O",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｐ",
+    "code_point": 65360,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER P",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER P",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER P",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｑ",
+    "code_point": 65361,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER Q",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER Q",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER Q",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｒ",
+    "code_point": 65362,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER R",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER R",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER R",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｓ",
+    "code_point": 65363,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER S",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER S",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER S",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｔ",
+    "code_point": 65364,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER T",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER T",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER T",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｕ",
+    "code_point": 65365,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER U",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER U",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER U",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｖ",
+    "code_point": 65366,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER V",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER V",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER V",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｗ",
+    "code_point": 65367,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER W",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER W",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER W",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｘ",
+    "code_point": 65368,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER X",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER X",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER X",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｙ",
+    "code_point": 65369,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER Y",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER Y",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER Y",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "ｚ",
+    "code_point": 65370,
+    "category": "유니코드",
+    "subcategory": "ㅍ",
+    "name": "FULLWIDTH LATIN SMALL LETTER Z",
+    "short_name": "FULLWIDTH LATIN SMALL LETTER Z",
+    "short_names": "FULLWIDTH LATIN SMALL LETTER Z",
+    "block": "FULLWIDTH"
+  },
+  {
+    "character": "Α",
+    "code_point": 913,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER ALPHA",
+    "short_name": "GREEK CAPITAL LETTER ALPHA",
+    "short_names": "GREEK CAPITAL LETTER ALPHA",
+    "block": "GREEK"
+  },
+  {
+    "character": "Β",
+    "code_point": 914,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER BETA",
+    "short_name": "GREEK CAPITAL LETTER BETA",
+    "short_names": "GREEK CAPITAL LETTER BETA",
+    "block": "GREEK"
+  },
+  {
+    "character": "Γ",
+    "code_point": 915,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER GAMMA",
+    "short_name": "GREEK CAPITAL LETTER GAMMA",
+    "short_names": "GREEK CAPITAL LETTER GAMMA",
+    "block": "GREEK"
+  },
+  {
+    "character": "Δ",
+    "code_point": 916,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER DELTA",
+    "short_name": "GREEK CAPITAL LETTER DELTA",
+    "short_names": "GREEK CAPITAL LETTER DELTA",
+    "block": "GREEK"
+  },
+  {
+    "character": "Ε",
+    "code_point": 917,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER EPSILON",
+    "short_name": "GREEK CAPITAL LETTER EPSILON",
+    "short_names": "GREEK CAPITAL LETTER EPSILON",
+    "block": "GREEK"
+  },
+  {
+    "character": "Ζ",
+    "code_point": 918,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER ZETA",
+    "short_name": "GREEK CAPITAL LETTER ZETA",
+    "short_names": "GREEK CAPITAL LETTER ZETA",
+    "block": "GREEK"
+  },
+  {
+    "character": "Η",
+    "code_point": 919,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER ETA",
+    "short_name": "GREEK CAPITAL LETTER ETA",
+    "short_names": "GREEK CAPITAL LETTER ETA",
+    "block": "GREEK"
+  },
+  {
+    "character": "Θ",
+    "code_point": 920,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER THETA",
+    "short_name": "GREEK CAPITAL LETTER THETA",
+    "short_names": "GREEK CAPITAL LETTER THETA",
+    "block": "GREEK"
+  },
+  {
+    "character": "Ι",
+    "code_point": 921,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER IOTA",
+    "short_name": "GREEK CAPITAL LETTER IOTA",
+    "short_names": "GREEK CAPITAL LETTER IOTA",
+    "block": "GREEK"
+  },
+  {
+    "character": "Κ",
+    "code_point": 922,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER KAPPA",
+    "short_name": "GREEK CAPITAL LETTER KAPPA",
+    "short_names": "GREEK CAPITAL LETTER KAPPA",
+    "block": "GREEK"
+  },
+  {
+    "character": "Λ",
+    "code_point": 923,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER LAMDA",
+    "short_name": "GREEK CAPITAL LETTER LAMDA",
+    "short_names": "GREEK CAPITAL LETTER LAMDA",
+    "block": "GREEK"
+  },
+  {
+    "character": "Μ",
+    "code_point": 924,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER MU",
+    "short_name": "GREEK CAPITAL LETTER MU",
+    "short_names": "GREEK CAPITAL LETTER MU",
+    "block": "GREEK"
+  },
+  {
+    "character": "Ν",
+    "code_point": 925,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER NU",
+    "short_name": "GREEK CAPITAL LETTER NU",
+    "short_names": "GREEK CAPITAL LETTER NU",
+    "block": "GREEK"
+  },
+  {
+    "character": "Ξ",
+    "code_point": 926,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER XI",
+    "short_name": "GREEK CAPITAL LETTER XI",
+    "short_names": "GREEK CAPITAL LETTER XI",
+    "block": "GREEK"
+  },
+  {
+    "character": "Ο",
+    "code_point": 927,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER OMICRON",
+    "short_name": "GREEK CAPITAL LETTER OMICRON",
+    "short_names": "GREEK CAPITAL LETTER OMICRON",
+    "block": "GREEK"
+  },
+  {
+    "character": "Π",
+    "code_point": 928,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER PI",
+    "short_name": "GREEK CAPITAL LETTER PI",
+    "short_names": "GREEK CAPITAL LETTER PI",
+    "block": "GREEK"
+  },
+  {
+    "character": "Ρ",
+    "code_point": 929,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER RHO",
+    "short_name": "GREEK CAPITAL LETTER RHO",
+    "short_names": "GREEK CAPITAL LETTER RHO",
+    "block": "GREEK"
+  },
+  {
+    "character": "Σ",
+    "code_point": 931,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER SIGMA",
+    "short_name": "GREEK CAPITAL LETTER SIGMA",
+    "short_names": "GREEK CAPITAL LETTER SIGMA",
+    "block": "GREEK"
+  },
+  {
+    "character": "Τ",
+    "code_point": 932,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER TAU",
+    "short_name": "GREEK CAPITAL LETTER TAU",
+    "short_names": "GREEK CAPITAL LETTER TAU",
+    "block": "GREEK"
+  },
+  {
+    "character": "Υ",
+    "code_point": 933,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER UPSILON",
+    "short_name": "GREEK CAPITAL LETTER UPSILON",
+    "short_names": "GREEK CAPITAL LETTER UPSILON",
+    "block": "GREEK"
+  },
+  {
+    "character": "Φ",
+    "code_point": 934,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER PHI",
+    "short_name": "GREEK CAPITAL LETTER PHI",
+    "short_names": "GREEK CAPITAL LETTER PHI",
+    "block": "GREEK"
+  },
+  {
+    "character": "Χ",
+    "code_point": 935,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER CHI",
+    "short_name": "GREEK CAPITAL LETTER CHI",
+    "short_names": "GREEK CAPITAL LETTER CHI",
+    "block": "GREEK"
+  },
+  {
+    "character": "Ψ",
+    "code_point": 936,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER PSI",
+    "short_name": "GREEK CAPITAL LETTER PSI",
+    "short_names": "GREEK CAPITAL LETTER PSI",
+    "block": "GREEK"
+  },
+  {
+    "character": "Ω",
+    "code_point": 937,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK CAPITAL LETTER OMEGA",
+    "short_name": "GREEK CAPITAL LETTER OMEGA",
+    "short_names": "GREEK CAPITAL LETTER OMEGA",
+    "block": "GREEK"
+  },
+  {
+    "character": "α",
+    "code_point": 945,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER ALPHA",
+    "short_name": "GREEK SMALL LETTER ALPHA",
+    "short_names": "GREEK SMALL LETTER ALPHA",
+    "block": "GREEK"
+  },
+  {
+    "character": "β",
+    "code_point": 946,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER BETA",
+    "short_name": "GREEK SMALL LETTER BETA",
+    "short_names": "GREEK SMALL LETTER BETA",
+    "block": "GREEK"
+  },
+  {
+    "character": "γ",
+    "code_point": 947,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER GAMMA",
+    "short_name": "GREEK SMALL LETTER GAMMA",
+    "short_names": "GREEK SMALL LETTER GAMMA",
+    "block": "GREEK"
+  },
+  {
+    "character": "δ",
+    "code_point": 948,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER DELTA",
+    "short_name": "GREEK SMALL LETTER DELTA",
+    "short_names": "GREEK SMALL LETTER DELTA",
+    "block": "GREEK"
+  },
+  {
+    "character": "ε",
+    "code_point": 949,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER EPSILON",
+    "short_name": "GREEK SMALL LETTER EPSILON",
+    "short_names": "GREEK SMALL LETTER EPSILON",
+    "block": "GREEK"
+  },
+  {
+    "character": "ζ",
+    "code_point": 950,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER ZETA",
+    "short_name": "GREEK SMALL LETTER ZETA",
+    "short_names": "GREEK SMALL LETTER ZETA",
+    "block": "GREEK"
+  },
+  {
+    "character": "η",
+    "code_point": 951,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER ETA",
+    "short_name": "GREEK SMALL LETTER ETA",
+    "short_names": "GREEK SMALL LETTER ETA",
+    "block": "GREEK"
+  },
+  {
+    "character": "θ",
+    "code_point": 952,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER THETA",
+    "short_name": "GREEK SMALL LETTER THETA",
+    "short_names": "GREEK SMALL LETTER THETA",
+    "block": "GREEK"
+  },
+  {
+    "character": "ι",
+    "code_point": 953,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER IOTA",
+    "short_name": "GREEK SMALL LETTER IOTA",
+    "short_names": "GREEK SMALL LETTER IOTA",
+    "block": "GREEK"
+  },
+  {
+    "character": "κ",
+    "code_point": 954,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER KAPPA",
+    "short_name": "GREEK SMALL LETTER KAPPA",
+    "short_names": "GREEK SMALL LETTER KAPPA",
+    "block": "GREEK"
+  },
+  {
+    "character": "λ",
+    "code_point": 955,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER LAMDA",
+    "short_name": "GREEK SMALL LETTER LAMDA",
+    "short_names": "GREEK SMALL LETTER LAMDA",
+    "block": "GREEK"
+  },
+  {
+    "character": "μ",
+    "code_point": 956,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER MU",
+    "short_name": "GREEK SMALL LETTER MU",
+    "short_names": "GREEK SMALL LETTER MU",
+    "block": "GREEK"
+  },
+  {
+    "character": "ν",
+    "code_point": 957,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER NU",
+    "short_name": "GREEK SMALL LETTER NU",
+    "short_names": "GREEK SMALL LETTER NU",
+    "block": "GREEK"
+  },
+  {
+    "character": "ξ",
+    "code_point": 958,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER XI",
+    "short_name": "GREEK SMALL LETTER XI",
+    "short_names": "GREEK SMALL LETTER XI",
+    "block": "GREEK"
+  },
+  {
+    "character": "ο",
+    "code_point": 959,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER OMICRON",
+    "short_name": "GREEK SMALL LETTER OMICRON",
+    "short_names": "GREEK SMALL LETTER OMICRON",
+    "block": "GREEK"
+  },
+  {
+    "character": "π",
+    "code_point": 960,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER PI",
+    "short_name": "GREEK SMALL LETTER PI",
+    "short_names": "GREEK SMALL LETTER PI",
+    "block": "GREEK"
+  },
+  {
+    "character": "ρ",
+    "code_point": 961,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER RHO",
+    "short_name": "GREEK SMALL LETTER RHO",
+    "short_names": "GREEK SMALL LETTER RHO",
+    "block": "GREEK"
+  },
+  {
+    "character": "σ",
+    "code_point": 963,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER SIGMA",
+    "short_name": "GREEK SMALL LETTER SIGMA",
+    "short_names": "GREEK SMALL LETTER SIGMA",
+    "block": "GREEK"
+  },
+  {
+    "character": "τ",
+    "code_point": 964,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER TAU",
+    "short_name": "GREEK SMALL LETTER TAU",
+    "short_names": "GREEK SMALL LETTER TAU",
+    "block": "GREEK"
+  },
+  {
+    "character": "υ",
+    "code_point": 965,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER UPSILON",
+    "short_name": "GREEK SMALL LETTER UPSILON",
+    "short_names": "GREEK SMALL LETTER UPSILON",
+    "block": "GREEK"
+  },
+  {
+    "character": "φ",
+    "code_point": 966,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER PHI",
+    "short_name": "GREEK SMALL LETTER PHI",
+    "short_names": "GREEK SMALL LETTER PHI",
+    "block": "GREEK"
+  },
+  {
+    "character": "χ",
+    "code_point": 967,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER CHI",
+    "short_name": "GREEK SMALL LETTER CHI",
+    "short_names": "GREEK SMALL LETTER CHI",
+    "block": "GREEK"
+  },
+  {
+    "character": "ψ",
+    "code_point": 968,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER PSI",
+    "short_name": "GREEK SMALL LETTER PSI",
+    "short_names": "GREEK SMALL LETTER PSI",
+    "block": "GREEK"
+  },
+  {
+    "character": "ω",
+    "code_point": 969,
+    "category": "유니코드",
+    "subcategory": "ㅎ",
+    "name": "GREEK SMALL LETTER OMEGA",
+    "short_name": "GREEK SMALL LETTER OMEGA",
+    "short_names": "GREEK SMALL LETTER OMEGA",
+    "block": "GREEK"
+  }
+]

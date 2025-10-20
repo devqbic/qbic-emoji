@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Noto Color Emoji";
+  src: url("/Noto_Color_Emoji/NotoColorEmoji-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.fade-in.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 스크롤바 전체 스타일 STart */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+/* 스크롤바 트랙 (배경) */
+::-webkit-scrollbar-track {
+  background: #d8d8d8;
+  border-radius: 12px;
+  border: 1px solid #d8d8d8;
+}
+
+/* 스크롤바 슬라이더 (사용자가 드래그하는 부분) */
+::-webkit-scrollbar-thumb {
+  background: #808080;
+  border-radius: 12px;
+  border: 1px solid #808080;
+}
+
+/* 슬라이더에 마우스를 올렸을 때의 스타일 */
+::-webkit-scrollbar-thumb:hover {
+  background: #808080;
+  border: 1px solid #d8d8d8;
+}
+/* 스크롤바 전체 스타일 End */
